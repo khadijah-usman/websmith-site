@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Haven Cafe</title>
+    <meta name="description" content="The story behind Haven Cafe — our people, our values, and our love for extraordinary coffee.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-ring"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-mug-hot"></i>
+                <span>Haven</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-btn" onclick="window.location.href='contact.html'">
+                    <i class="far fa-calendar"></i>
+                    <span>Reserve</span>
+                </button>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1920&auto=format&fit=crop&q=80');"></div>
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content container">
+            <span class="section-label" data-animate>Who we are</span>
+            <h1 data-animate data-animate-delay="1">Our Story</h1>
+            <p data-animate data-animate-delay="2">Five years of craft, community, and coffee that we're genuinely proud of</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="about-story">
+        <div class="container">
+            <div class="about-story-grid">
+                <div class="about-story-image" data-animate>
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&auto=format&fit=crop&q=85" alt="Haven Cafe interior — warm wooden bar and exposed brick">
+                </div>
+                <div class="about-story-text">
+                    <span class="section-label" data-animate>How it began</span>
+                    <h2 class="section-title" data-animate data-animate-delay="1">A dream, a corner, and a thousand cups later</h2>
+                    <p data-animate data-animate-delay="2">
+                        Haven Cafe was born in 2019 from a simple belief: Portland deserved a neighborhood cafe that felt genuinely welcoming. Not trendy for the sake of it, not precious about its rituals — just a warm, honest place where great coffee and great company could coexist.
+                    </p>
+                    <p data-animate data-animate-delay="3">
+                        Founder Sarah Lin poured her savings and five years of barista experience into a 900 sq ft space on Oak Street. The bar was rough-hewn reclaimed wood, the espresso machine secondhand, and the seating mismatched on purpose. It felt like someone's home — because it was meant to.
+                    </p>
+                    <p data-animate data-animate-delay="4">
+                        Word spread quickly. Within six months we were roasting our own beans. Within a year we'd hired a dedicated pastry team. What hasn't changed is the reason we open the doors every morning: to make someone's day a little better, one cup at a time.
+                    </p>
+                    <div class="about-story-badges" data-animate data-animate-delay="5">
+                        <span class="badge-pill"><i class="fas fa-leaf"></i> Fair Trade</span>
+                        <span class="badge-pill"><i class="fas fa-fire-alt"></i> Small Batch</span>
+                        <span class="badge-pill"><i class="fas fa-heart"></i> Family Run</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Banner -->
+    <section class="about-stats">
+        <div class="container">
+            <div class="about-stats-grid">
+                <div class="about-stat-item" data-animate>
+                    <i class="fas fa-mug-hot"></i>
+                    <span class="about-stat-number" data-count="2000" data-suffix="+">0</span>
+                    <span class="about-stat-label">Cups poured daily</span>
+                </div>
+                <div class="about-stat-item" data-animate data-animate-delay="1">
+                    <i class="fas fa-leaf"></i>
+                    <span class="about-stat-number" data-count="100" data-suffix="%">0</span>
+                    <span class="about-stat-label">Organic, direct-trade beans</span>
+                </div>
+                <div class="about-stat-item" data-animate data-animate-delay="2">
+                    <i class="fas fa-users"></i>
+                    <span class="about-stat-number" data-count="12000" data-suffix="+">0</span>
+                    <span class="about-stat-label">Loyal regulars</span>
+                </div>
+                <div class="about-stat-item" data-animate data-animate-delay="3">
+                    <i class="fas fa-star"></i>
+                    <span class="about-stat-number" data-count="49" data-suffix=" / 5">0</span>
+                    <span class="about-stat-label">Average rating</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values -->
+    <section class="about-values">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label" data-animate>What drives us</span>
+                <h2 class="section-title" data-animate data-animate-delay="1">Our values</h2>
+                <p class="section-subtitle" data-animate data-animate-delay="2">These aren't words on a wall — they're the decisions we make before 5am every morning</p>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card" data-animate>
+                    <div class="feature-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Sustainability First</h3>
+                    <p>We source exclusively from farms with fair trade certification and direct-trade relationships. Our packaging is compostable. Our waste goes to local compost programs.</p>
+                </div>
+
+                <div class="value-card" data-animate data-animate-delay="1">
+                    <div class="feature-icon">
+                        <i class="fas fa-fire-alt"></i>
+                    </div>
+                    <h3>Craft Without Compromise</h3>
+                    <p>We roast daily in small batches. We dial in our espresso every morning. We bake from scratch, never from frozen. Quality is non-negotiable, even on a Tuesday.</p>
+                </div>
+
+                <div class="value-card" data-animate data-animate-delay="2">
+                    <div class="feature-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Community Over Everything</h3>
+                    <p>We host local art shows, neighborhood meetups, and open-mic nights. We pay above minimum wage. We partner with Portland food banks each holiday season.</p>
+                </div>
+
+                <div class="value-card" data-animate data-animate-delay="3">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Genuine Hospitality</h3>
+                    <p>We learn regulars' names. We remember your order. We mean it when we ask how your day is. Hospitality here isn't a script — it's just who we are.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process / How We Roast -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label" data-animate>From farm to cup</span>
+                <h2 class="section-title" data-animate data-animate-delay="1">How we roast</h2>
+                <p class="section-subtitle" data-animate data-animate-delay="2">Every bag you open started months ago as a relationship with a farmer</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-step" data-animate>
+                    <div class="process-number">01</div>
+                    <div class="process-icon"><i class="fas fa-globe-americas"></i></div>
+                    <h3>Source Direct</h3>
+                    <p>We visit farms in Colombia, Ethiopia, and Guatemala annually to taste and negotiate harvest contracts directly — no middlemen, just handshakes.</p>
+                </div>
+                <div class="process-step" data-animate data-animate-delay="1">
+                    <div class="process-number">02</div>
+                    <div class="process-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3>Ship Green</h3>
+                    <p>Green (unroasted) beans arrive in GrainPro bags to preserve moisture, typically within two months of harvest — fresher than any supermarket shelf.</p>
+                </div>
+                <div class="process-step" data-animate data-animate-delay="2">
+                    <div class="process-number">03</div>
+                    <div class="process-icon"><i class="fas fa-fire"></i></div>
+                    <h3>Roast Small</h3>
+                    <p>Our 5kg drum roaster runs once a day. Small batches mean every profile is dialed in fresh, and beans never sit for more than a week before they reach you.</p>
+                </div>
+                <div class="process-step" data-animate data-animate-delay="3">
+                    <div class="process-number">04</div>
+                    <div class="process-icon"><i class="fas fa-mug-hot"></i></div>
+                    <h3>Brew & Serve</h3>
+                    <p>From our La Marzocco to your hands in under a minute. Every shot is pulled fresh — no batch brew sitting on a burner, no flavor left behind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label" data-animate>The people behind the cup</span>
+                <h2 class="section-title" data-animate data-animate-delay="1">Meet the team</h2>
+                <p class="section-subtitle" data-animate data-animate-delay="2">Every great cup starts with a great person behind the bar</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card" data-animate>
+                    <div class="team-card-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&auto=format&fit=crop&crop=face&q=85" alt="Sarah Lin - Founder">
+                    </div>
+                    <div class="team-card-info">
+                        <h3>Sarah Lin</h3>
+                        <span class="role">Founder & Head Roaster</span>
+                        <p>Sarah spent five years as a competition barista before opening Haven. She's the reason every bag of beans you smell here makes you stop mid-sentence.</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-animate data-animate-delay="1">
+                    <div class="team-card-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop&crop=face&q=85" alt="Marcus Webb - Head Barista">
+                    </div>
+                    <div class="team-card-info">
+                        <h3>Marcus Webb</h3>
+                        <span class="role">Head Barista</span>
+                        <p>Marcus came to us from Melbourne's specialty coffee scene and brought his obsession with extraction science with him. His latte art makes people take photos before they drink.</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-animate data-animate-delay="2">
+                    <div class="team-card-image">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&auto=format&fit=crop&crop=face&q=85" alt="Priya Nair - Head Baker">
+                    </div>
+                    <div class="team-card-info">
+                        <h3>Priya Nair</h3>
+                        <span class="role">Head Baker & Pastry Chef</span>
+                        <p>Priya trained at a patisserie in Lyon and returned to Portland to bake the croissants she always wanted. She arrives at 4am and considers it the best part of her day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label" data-animate>A glimpse inside</span>
+                <h2 class="section-title" data-animate data-animate-delay="1">Life at Haven</h2>
+                <p class="section-subtitle" data-animate data-animate-delay="2">Click any photo to explore</p>
+            </div>
+
+            <div class="gallery-grid" data-animate data-animate-delay="3">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&auto=format&fit=crop&q=85" alt="Barista crafting espresso">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600&auto=format&fit=crop&q=85" alt="Perfect espresso shot">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&auto=format&fit=crop&q=85" alt="Fresh-baked croissants">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1561047029-3000c68339ca?w=600&auto=format&fit=crop&q=85" alt="Latte art rosette">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&auto=format&fit=crop&q=85" alt="Single-origin coffee beans">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-inner" data-animate>
+                <div class="newsletter-text">
+                    <span class="section-label">Stay in the loop</span>
+                    <h2>Coffee notes &amp; seasonal menus</h2>
+                    <p>No spam — just seasonal menu drops, roast updates, and occasional love letters about coffee.</p>
+                </div>
+                <form class="newsletter-form" aria-label="Newsletter signup">
+                    <input type="email" placeholder="your@email.com" aria-label="Email address" required>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Subscribe</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-animate>
+                <h2>Come say hello</h2>
+                <p>We're open every morning and we'd love to make your day a little better</p>
+                <div class="cta-buttons">
+                    <a href="menu.html" class="btn btn-primary">
+                        <i class="fas fa-utensils"></i>
+                        <span>See Our Menu</span>
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Find Us</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-mug-hot"></i>
+                        <span>Haven Cafe</span>
+                    </div>
+                    <p class="footer-tagline">Where every cup tells a story</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Hours</h4>
+                    <ul class="footer-info">
+                        <li><strong>Mon–Fri:</strong> 7:00 AM – 6:00 PM</li>
+                        <li><strong>Sat–Sun:</strong> 8:00 AM – 5:00 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Visit Us</h4>
+                    <ul class="footer-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 456 Oak Street, Portland, OR 97214</li>
+                        <li><i class="fas fa-phone"></i> (503) 555-0123</li>
+                        <li><i class="fas fa-envelope"></i> hello@havencafe.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Haven Cafe. All rights reserved.</p>
+                <p>Built by <a href="#">Websmith</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="lightbox-close" aria-label="Close lightbox"><i class="fas fa-times"></i></button>
+        <img class="lightbox-img" src="" alt="">
+        <p class="lightbox-caption"></p>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

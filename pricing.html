@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing — Websmith</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kickoff.css">
+</head>
+<body>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <span class="brand-icon">⚒</span>
+                <span class="brand-text">Websmith</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="process.html" class="nav-link">How it works</a></li>
+                <li><a href="pricing.html" class="nav-link active">Pricing</a></li>
+                <li><a href="questionnaire.html" class="nav-link">Kickoff</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-cta" onclick="location.href='contact.html'">Start project</button>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-label">Pricing</span>
+            <h1 class="page-title">Investment</h1>
+            <p class="page-subtitle">Transparent pricing. No hidden fees. No surprises.</p>
+            <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem;">
+                <a href="#estimator" class="btn btn-primary">
+                    <i class="fas fa-calculator"></i>
+                    <span>Build my estimate</span>
+                </a>
+                <a href="#packages" class="btn btn-secondary">
+                    <span>View packages</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-section" id="packages">
+        <div class="container">
+            <div class="pricing-grid">
+                <div class="pricing-card reveal">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">200</span>
+                            <span class="period">– $450</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 1–3 pages</li>
+                        <li><i class="fas fa-check"></i> Mobile responsive</li>
+                        <li><i class="fas fa-check"></i> Contact form</li>
+                        <li><i class="fas fa-check"></i> 1 week delivery</li>
+                        <li><i class="fas fa-check"></i> 30-day support</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline">Get started</a>
+                </div>
+
+                <div class="pricing-card featured reveal reveal-delay-1">
+                    <div class="featured-badge">Most popular</div>
+                    <div class="pricing-header">
+                        <h3>Standard</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">500</span>
+                            <span class="period">– $1,400</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 5–8 pages</li>
+                        <li><i class="fas fa-check"></i> Custom design system</li>
+                        <li><i class="fas fa-check"></i> SEO optimization</li>
+                        <li><i class="fas fa-check"></i> CMS integration</li>
+                        <li><i class="fas fa-check"></i> Mood board included</li>
+                        <li><i class="fas fa-check"></i> 2–3 weeks delivery</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Get started</a>
+                </div>
+
+                <div class="pricing-card reveal reveal-delay-2">
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">1,500</span>
+                            <span class="period">+</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited pages</li>
+                        <li><i class="fas fa-check"></i> E-commerce</li>
+                        <li><i class="fas fa-check"></i> Custom animations</li>
+                        <li><i class="fas fa-check"></i> Advanced features</li>
+                        <li><i class="fas fa-check"></i> Priority support</li>
+                        <li><i class="fas fa-check"></i> 4+ weeks delivery</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline">Get started</a>
+                </div>
+            </div>
+
+            <div class="pricing-yearly reveal">
+                <div class="pricing-yearly-inner">
+                    <div class="pricing-yearly-left">
+                        <span class="section-label">Ongoing costs</span>
+                        <h3>After launch — <span style="color:var(--accent)">$50 / year</span></h3>
+                        <p>Hosting is included in your package price. The only recurring cost after launch is $50/year — covering your domain renewal and site maintenance. That's it.</p>
+                    </div>
+                    <div class="pricing-yearly-right">
+                        <div class="pricing-yearly-item">
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <strong>Domain name</strong>
+                                <span>Your .com address, renewed annually</span>
+                            </div>
+                        </div>
+                        <div class="pricing-yearly-item">
+                            <i class="fas fa-wrench"></i>
+                            <div>
+                                <strong>Maintenance</strong>
+                                <span>Keeps your site updated and running smoothly</span>
+                            </div>
+                        </div>
+                        <div class="pricing-yearly-item" style="border-color:rgba(173,255,47,0.25); background:rgba(173,255,47,0.05);">
+                            <i class="fas fa-server" style="color:var(--text3)"></i>
+                            <div>
+                                <strong style="color:var(--text2)">Hosting</strong>
+                                <span style="color:var(--accent); font-size:0.75rem;">Included in your package — no extra charge</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-note reveal">
+                <i class="fas fa-info-circle"></i>
+                <p>All packages include domain connection, basic hosting setup, and 30 days of post-launch support. Mood board & branding questionnaire included in Standard and Premium. Need something custom? <a href="contact.html">Let's talk.</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Estimator -->
+    <section class="pe-section" id="estimator">
+        <div class="pe-section-banner">
+            <div class="container">
+                <div class="pe-banner-inner">
+                    <div>
+                        <span class="section-label">Interactive tool</span>
+                        <h2 class="pe-banner-title">Not sure which package you need?<br><span>Build your estimate in 30 seconds.</span></h2>
+                    </div>
+                    <div class="pe-banner-stats">
+                        <div class="pe-banner-stat"><span>3</span>Packages</div>
+                        <div class="pe-banner-stat"><span>Live</span>Price updates</div>
+                        <div class="pe-banner-stat"><span>0</span>Commitment</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="pe-wrapper">
+                <div class="section-header reveal" style="display:none"></div>
+
+                <div class="pe-grid reveal">
+                    <!-- Controls -->
+                    <div class="pe-controls">
+
+                        <div>
+                            <p class="pe-group-title">What type of site?</p>
+                            <div class="pe-type-btns">
+                                <button class="pe-type-btn active" data-type="restaurant"><span>🍽️</span>Restaurant/Cafe</button>
+                                <button class="pe-type-btn" data-type="portfolio"><span>👤</span>Portfolio</button>
+                                <button class="pe-type-btn" data-type="business"><span>🏢</span>Business</button>
+                                <button class="pe-type-btn" data-type="ecommerce"><span>🛍️</span>E-commerce</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="pe-group-title">Features needed</p>
+                            <div class="pe-toggle-grid" id="peFeatures">
+                                <!-- Filled by JS based on type -->
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="pe-group-title">Extras</p>
+                            <div class="pe-toggle-grid">
+                                <button class="pe-toggle" data-extra="animations" data-cost="200"><i class="fas fa-magic"></i> Custom animations</button>
+                                <button class="pe-toggle" data-extra="seo" data-cost="150"><i class="fas fa-search"></i> SEO optimization</button>
+                                <button class="pe-toggle" data-extra="cms" data-cost="150"><i class="fas fa-edit"></i> CMS / editable</button>
+                                <button class="pe-toggle" data-extra="rush" data-cost="0"><i class="fas fa-fire"></i> Rush turnaround</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Result card -->
+                    <div class="pe-result tier-standard" id="peResult">
+                        <p class="pe-result-tier" id="peTier">Standard</p>
+                        <div class="pe-result-price" id="pePrice">$500 – $1,400</div>
+                        <p class="pe-result-desc" id="peDesc">A fully custom multi-page site with everything your business needs to stand out online.</p>
+                        <div class="pe-result-divider"></div>
+                        <div class="pe-result-breakdown" id="peBreakdown"></div>
+                        <div class="pe-result-total">
+                            <span>Estimated total</span>
+                            <span id="peTotalPrice">$500 – $1,400</span>
+                        </div>
+                        <div class="pe-recurring">
+                            <strong>After launch:</strong> $50/year covers domain renewal + maintenance. Hosting is included in your package.
+                        </div>
+                        <a href="questionnaire.html" class="btn btn-primary btn-full">
+                            <span>Get exact quote</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand"><span class="brand-icon">⚒</span><span class="brand-text">Websmith</span></div>
+                    <p>Building websites that stand out.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="work.html">Work</a>
+                    <a href="services.html">Services</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="questionnaire.html">Brand Quiz</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Websmith. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+    // ── Pricing Page Estimator ──────────────────────────────────────
+    const FEATURES_BY_TYPE = {
+        restaurant: [
+            { icon:'fa-utensils',       label:'Menu page',          cost:0 },
+            { icon:'fa-shopping-bag',   label:'Online ordering',    cost:250 },
+            { icon:'fa-calendar-check', label:'Reservations',       cost:150 },
+            { icon:'fa-images',         label:'Photo gallery',      cost:75 },
+            { icon:'fa-book-open',      label:'About/story page',   cost:0 },
+            { icon:'fa-map-marker-alt', label:'Location & hours',   cost:0 },
+        ],
+        portfolio: [
+            { icon:'fa-th',             label:'Portfolio gallery',  cost:100 },
+            { icon:'fa-user',           label:'About/bio page',     cost:0 },
+            { icon:'fa-concierge-bell', label:'Services page',      cost:0 },
+            { icon:'fa-quote-left',     label:'Testimonials',       cost:50 },
+            { icon:'fa-calendar',       label:'Booking/calendar',   cost:150 },
+            { icon:'fa-pen-nib',        label:'Blog',               cost:150 },
+        ],
+        business: [
+            { icon:'fa-cogs',           label:'Services page',      cost:0 },
+            { icon:'fa-users',          label:'Team page',          cost:75 },
+            { icon:'fa-briefcase',      label:'Case studies',       cost:150 },
+            { icon:'fa-quote-left',     label:'Testimonials',       cost:50 },
+            { icon:'fa-calendar',       label:'Booking',            cost:150 },
+            { icon:'fa-pen-nib',        label:'Blog',               cost:150 },
+        ],
+        ecommerce: [
+            { icon:'fa-th-large',       label:'Product catalog',    cost:0 },
+            { icon:'fa-shopping-cart',  label:'Shopping cart',      cost:0 },
+            { icon:'fa-lock',           label:'Secure checkout',    cost:0 },
+            { icon:'fa-boxes',          label:'Inventory mgmt',     cost:200 },
+            { icon:'fa-user-circle',    label:'Customer accounts',  cost:200 },
+            { icon:'fa-tag',            label:'Discount codes',     cost:100 },
+        ],
+    };
+
+    const TIERS = {
+        starter:  { label:'Starter',  min:200,  max:450,  cls:'tier-starter',  desc:'A clean, simple presence — ideal for getting online fast.' },
+        standard: { label:'Standard', min:500,  max:1400, cls:'tier-standard', desc:'A fully custom multi-page site with everything you need.' },
+        premium:  { label:'Premium',  min:1500, max:null, cls:'tier-premium',  desc:'Advanced features, e-commerce, and full custom build.' },
+    };
+
+    let peState = { type:'restaurant', features: new Set(), extras: new Set() };
+
+    function getBaseRange(type) {
+        if (type === 'ecommerce') return { min:800, max:2500, tier:'premium' };
+        return { min:300, max:900, tier:'standard' };
+    }
+
+    function calcPricing() {
+        const base    = getBaseRange(peState.type);
+        const feats   = FEATURES_BY_TYPE[peState.type] || [];
+        const selFeats= feats.filter(f => peState.features.has(f.label));
+        const featCost= selFeats.reduce((s,f) => s + f.cost, 0);
+
+        const EXTRA_COSTS = { animations:200, seo:150, cms:150, rush:0 };
+        const extraCost   = [...peState.extras].reduce((s,e) => s + (EXTRA_COSTS[e]||0), 0);
+
+        let minTotal = base.min + featCost + extraCost;
+        let maxTotal = base.max ? base.max + featCost + extraCost : null;
+
+        // Determine tier
+        let tier = 'starter';
+        if (minTotal >= 1500 || base.tier === 'premium') tier = 'premium';
+        else if (minTotal >= 500) tier = 'standard';
+
+        if (peState.extras.has('rush') && tier === 'starter') tier = 'standard';
+
+        return { min: minTotal, max: maxTotal, tier, selFeats, extraCost, featCost };
+    }
+
+    function fmtPrice(min, max) {
+        if (!max) return `$${min.toLocaleString()}+`;
+        return `$${min.toLocaleString()} – $${max.toLocaleString()}`;
+    }
+
+    function renderFeatureToggles() {
+        const container = document.getElementById('peFeatures');
+        if (!container) return;
+        const feats = FEATURES_BY_TYPE[peState.type] || [];
+        container.innerHTML = feats.map(f => `
+            <button class="pe-toggle ${peState.features.has(f.label)?'active':''}" data-feat="${f.label}" data-cost="${f.cost}">
+                <i class="fas ${f.icon}"></i> ${f.label}${f.cost ? ` <em style="opacity:.55;font-size:.7rem">+$${f.cost}</em>` : ''}
+            </button>
+        `).join('');
+        container.querySelectorAll('.pe-toggle').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const feat = btn.dataset.feat;
+                peState.features.has(feat) ? peState.features.delete(feat) : peState.features.add(feat);
+                btn.classList.toggle('active');
+                updateResult();
+            });
+        });
+    }
+
+    function updateResult() {
+        const { min, max, tier, selFeats, extraCost, featCost } = calcPricing();
+        const t = TIERS[tier];
+        const resultEl = document.getElementById('peResult');
+        if (!resultEl) return;
+
+        resultEl.className = `pe-result ${t.cls}`;
+        document.getElementById('peTier').textContent  = t.label + ' package';
+        document.getElementById('pePrice').textContent = fmtPrice(min, max);
+        document.getElementById('peDesc').textContent  = t.desc;
+        document.getElementById('peTotalPrice').textContent = fmtPrice(min, max);
+
+        const breakdownEl = document.getElementById('peBreakdown');
+        const lines = [];
+        const baseRange = getBaseRange(peState.type);
+        lines.push({ k: 'Base site', v: fmtPrice(baseRange.min, baseRange.max) });
+        selFeats.filter(f => f.cost > 0).forEach(f => lines.push({ k: f.label, v: `+$${f.cost}` }));
+        if ([...peState.extras].length) {
+            const EXTRA_LABELS = { animations:'Custom animations', seo:'SEO optimization', cms:'CMS/editable', rush:'Rush note (discussed)' };
+            const EXTRA_COSTS  = { animations:200, seo:150, cms:150, rush:0 };
+            [...peState.extras].forEach(e => lines.push({ k: EXTRA_LABELS[e], v: EXTRA_COSTS[e] ? `+$${EXTRA_COSTS[e]}` : 'Noted' }));
+        }
+        breakdownEl.innerHTML = lines.map(l => `<div class="pe-result-line"><span>${l.k}</span><span>${l.v}</span></div>`).join('');
+    }
+
+    // Init type buttons
+    document.querySelectorAll('.pe-type-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('.pe-type-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            peState.type = btn.dataset.type;
+            peState.features.clear();
+            renderFeatureToggles();
+            updateResult();
+        });
+    });
+
+    // Init extra toggles
+    document.querySelectorAll('[data-extra]').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const key = btn.dataset.extra;
+            peState.extras.has(key) ? peState.extras.delete(key) : peState.extras.add(key);
+            btn.classList.toggle('active');
+            updateResult();
+        });
+    });
+
+    // Init
+    renderFeatureToggles();
+    updateResult();
+    </script>
+</body>
+</html>

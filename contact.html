@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Websmith</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <span class="brand-icon">⚒</span>
+                <span class="brand-text">Websmith</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="process.html" class="nav-link">How it works</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="questionnaire.html" class="nav-link">Kickoff</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <button class="nav-cta" onclick="location.href='contact.html'">Start project</button>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-label">Get in touch</span>
+            <h1 class="page-title">Let's build<br>something great</h1>
+            <p class="page-subtitle">Have a project in mind? Let's talk about bringing it to life.</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info reveal">
+                    <h2 class="contact-heading">Reach out directly</h2>
+                    <p>I typically respond within 24 hours. For urgent projects, WhatsApp is the fastest way to reach me.</p>
+                    <div class="contact-methods">
+                        <a href="mailto:hello@websmith.com" class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@websmith.com</span>
+                        </a>
+                        <a href="#" class="contact-method">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="#" class="contact-method">
+                            <i class="fab fa-instagram"></i>
+                            <span>@websmith</span>
+                        </a>
+                    </div>
+                    <div class="contact-availability">
+                        <span class="badge-dot"></span>
+                        <span>Currently available for new projects</span>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal reveal-delay-1" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="project">Project type</label>
+                        <select id="project" name="project" required>
+                            <option value="">Select a type</option>
+                            <option value="website">Custom website</option>
+                            <option value="ecommerce">E-commerce</option>
+                            <option value="portfolio">Portfolio</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Budget range</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select a range</option>
+                            <option value="starter">$200 – $450</option>
+                            <option value="standard">$500 – $1,400</option>
+                            <option value="premium">$1,500+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Tell me about your project</label>
+                        <textarea id="message" name="message" rows="5" placeholder="What are you building? Who's it for?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Send message</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand"><span class="brand-icon">⚒</span><span class="brand-text">Websmith</span></div>
+                    <p>Building websites that stand out.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="work.html">Work</a>
+                    <a href="services.html">Services</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="questionnaire.html">Brand Quiz</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Websmith. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

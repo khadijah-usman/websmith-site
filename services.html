@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services — Websmith</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <span class="brand-icon">⚒</span>
+                <span class="brand-text">Websmith</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="services.html" class="nav-link active">Services</a></li>
+                <li><a href="process.html" class="nav-link">How it works</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="questionnaire.html" class="nav-link">Kickoff</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-cta" onclick="location.href='contact.html'">Start project</button>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-label">What I build</span>
+            <h1 class="page-title">Services</h1>
+            <p class="page-subtitle">Every project is built from scratch — no drag-and-drop, no templates, no limits.</p>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>Custom websites</h3>
+                    <p>Hand-coded from scratch. No WordPress, no Wix, no templates. Every pixel intentional, every line optimized.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Fully responsive</li>
+                        <li><i class="fas fa-check"></i> Lightning fast</li>
+                        <li><i class="fas fa-check"></i> SEO optimized</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <h3>E-commerce</h3>
+                    <p>Custom online stores that convert browsers into buyers. Seamless checkout, inventory management, secure payments.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Stripe integration</li>
+                        <li><i class="fas fa-check"></i> Product management</li>
+                        <li><i class="fas fa-check"></i> Cart & checkout</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Brand experiences</h3>
+                    <p>Interactive portfolios and brand showcases that tell your story. For creatives, photographers, and agencies.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Custom animations</li>
+                        <li><i class="fas fa-check"></i> Gallery systems</li>
+                        <li><i class="fas fa-check"></i> Case studies</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Landing pages</h3>
+                    <p>High-converting single-page sites built to drive action. Perfect for product launches, campaigns, and lead gen.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Conversion focused</li>
+                        <li><i class="fas fa-check"></i> A/B test ready</li>
+                        <li><i class="fas fa-check"></i> Fast turnaround</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-icon"><i class="fas fa-wrench"></i></div>
+                    <h3>Site maintenance</h3>
+                    <p>Ongoing updates, performance monitoring, and improvements to keep your site fast, secure, and current.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Monthly updates</li>
+                        <li><i class="fas fa-check"></i> Performance audits</li>
+                        <li><i class="fas fa-check"></i> Priority support</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon"><i class="fas fa-search"></i></div>
+                    <h3>SEO & speed</h3>
+                    <p>Technical SEO audits, Core Web Vitals optimization, and structured data to help your site rank and load fast.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Core Web Vitals</li>
+                        <li><i class="fas fa-check"></i> Schema markup</li>
+                        <li><i class="fas fa-check"></i> Lighthouse 90+</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="services-cta reveal">
+                <p>Not sure which service fits?</p>
+                <a href="contact.html" class="btn btn-primary">
+                    <span>Let's talk</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand"><span class="brand-icon">⚒</span><span class="brand-text">Websmith</span></div>
+                    <p>Building websites that stand out.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="work.html">Work</a>
+                    <a href="services.html">Services</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="questionnaire.html">Brand Quiz</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Websmith. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

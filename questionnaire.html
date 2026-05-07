@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Kickoff — Websmith</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kickoff.css">
+</head>
+<body>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <span class="brand-icon">⚒</span>
+                <span class="brand-text">Websmith</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="process.html" class="nav-link">How it works</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="questionnaire.html" class="nav-link active">Brand Quiz</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-cta" onclick="location.href='contact.html'">Start project</button>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="ko-hero">
+        <div class="container">
+            <div class="ko-hero-inner">
+                <div class="ko-hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Project kickoff</span>
+                </div>
+                <h1 class="ko-hero-title">Let's build your <span class="highlight">dream website</span></h1>
+                <p class="ko-hero-sub">Answer a few questions and I'll create a custom mood board within 2–3 days. You approve the vibe before I start building.</p>
+                <div class="ko-hero-steps">
+                    <div class="ko-hero-step"><span>01</span>Answer questions</div>
+                    <i class="fas fa-arrow-right"></i>
+                    <div class="ko-hero-step"><span>02</span>Get mood board</div>
+                    <i class="fas fa-arrow-right"></i>
+                    <div class="ko-hero-step"><span>03</span>Approve & build</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ko-section">
+        <div class="container">
+            <div class="ko-wrapper">
+
+                <!-- Progress bar -->
+                <div class="ko-progress" id="koProgress">
+                    <div class="ko-progress-top">
+                        <button class="ko-back-btn" id="koBack" style="visibility:hidden">
+                            <i class="fas fa-arrow-left"></i> Back
+                        </button>
+                        <span class="ko-step-label" id="koStepLabel">Step 1 of 1</span>
+                        <span class="ko-pct" id="koPct">0%</span>
+                    </div>
+                    <div class="ko-bar"><div class="ko-bar-fill" id="koBarFill"></div></div>
+                    <div class="ko-dots" id="koDots"></div>
+                </div>
+
+                <!-- Question area -->
+                <div class="ko-question-area" id="koQuestionArea">
+                    <!-- Rendered by JS -->
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand"><span class="brand-icon">⚒</span><span class="brand-text">Websmith</span></div>
+                    <p>Building websites that stand out.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="work.html">Work</a>
+                    <a href="services.html">Services</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="questionnaire.html">Brand Quiz</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Websmith. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/kickoff.js"></script>
+</body>
+</html>

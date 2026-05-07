@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haven Cafe — Artisan Coffee & Fresh Pastries · Portland, OR</title>
+    <meta name="description" content="Portland's finest artisan cafe. Organic single-origin coffee, handcrafted pastries, warm atmosphere. Est. 2019 on Oak Street.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div class="page-loader" id="pageLoader">
+    <div class="loader-logo">
+        <i class="fas fa-mug-hot"></i>
+        <span>Haven</span>
+    </div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+            <i class="fas fa-mug-hot"></i>
+            <span>Haven</span>
+        </a>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="menu.html" class="nav-link">Menu</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="contact.html" class="nav-btn">
+                <i class="far fa-calendar"></i>
+                <span>Reserve a Table</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <div class="hero-badge">
+            <i class="fas fa-award"></i>
+            <span>Portland's Finest — Est. 2019</span>
+        </div>
+
+        <h1 class="hero-title">
+            <span class="hero-title-line">Where every cup</span>
+            <span class="hero-title-line"><em>tells a story</em></span>
+        </h1>
+
+        <p class="hero-subtitle">
+            Artisan coffee, handcrafted pastries, and moments worth savoring — right in the heart of Portland.
+        </p>
+
+        <div class="hero-cta">
+            <a href="menu.html" class="btn btn-primary">
+                <span>Explore Our Menu</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#features" class="btn btn-secondary">
+                <span>Discover More</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+
+        <div class="hero-stats">
+            <div class="stat-item">
+                <i class="fas fa-coffee"></i>
+                <div class="stat-content">
+                    <span class="stat-number">2,000+</span>
+                    <span class="stat-label">Cups daily</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-leaf"></i>
+                <div class="stat-content">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Organic</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-star"></i>
+                <div class="stat-content">
+                    <span class="stat-number">4.9★</span>
+                    <span class="stat-label">Rating</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-indicator">
+        <span>Scroll to explore</span>
+        <i class="fas fa-chevron-down"></i>
+    </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+    <div class="marquee-track">
+        <div class="marquee-content">
+            <span class="marquee-item"><i class="fas fa-circle"></i> Single-Origin Coffee</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Baked Fresh Daily</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Organic & Sustainable</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> In-House Roasting</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Portland Community</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Est. 2019</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Seasonal Specials</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Fair Trade Certified</span>
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+            <span class="marquee-item"><i class="fas fa-circle"></i> Single-Origin Coffee</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Baked Fresh Daily</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Organic & Sustainable</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> In-House Roasting</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Portland Community</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Est. 2019</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Seasonal Specials</span>
+            <span class="marquee-item"><i class="fas fa-circle"></i> Fair Trade Certified</span>
+        </div>
+    </div>
+</div>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+    <div class="container">
+        <div class="section-header" data-animate>
+            <span class="section-label">Why choose us</span>
+            <h2 class="section-title">Crafted with passion,<br>served with care</h2>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card" data-animate data-animate-delay="1">
+                <div class="feature-icon"><i class="fas fa-seedling"></i></div>
+                <h3 class="feature-title">Organic & Sustainable</h3>
+                <p class="feature-description">We source from ethical, direct-trade farms where workers are paid fairly and the land is respected. Every cup you drink supports a better supply chain.</p>
+            </div>
+            <div class="feature-card" data-animate data-animate-delay="2">
+                <div class="feature-icon"><i class="fas fa-fire-alt"></i></div>
+                <h3 class="feature-title">Roasted In-House Daily</h3>
+                <p class="feature-description">Our roaster fires up before dawn every morning. Small-batch, dialed in fresh — the difference in flavor is something you can actually taste.</p>
+            </div>
+            <div class="feature-card" data-animate data-animate-delay="3">
+                <div class="feature-icon"><i class="fas fa-bread-slice"></i></div>
+                <h3 class="feature-title">Handcrafted Pastries</h3>
+                <p class="feature-description">Our bakers arrive at 4am to laminate croissants, proof brioche, and build flavor from scratch. Nothing here comes from a freezer.</p>
+            </div>
+            <div class="feature-card" data-animate data-animate-delay="4">
+                <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                <h3 class="feature-title">Community Hub</h3>
+                <p class="feature-description">More than a cafe — we host art shows, open-mics, and morning meetups. Neighbors become regulars. Regulars become family.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HOW IT WORKS / PROCESS -->
+<section class="process-section">
+    <div class="container">
+        <div class="section-header text-center" data-animate>
+            <span class="section-label">The Haven process</span>
+            <h2 class="section-title">From seed to cup</h2>
+            <p class="section-subtitle">Every detail matters. Here's how we make sure your coffee is extraordinary.</p>
+        </div>
+        <div class="process-grid">
+            <div class="process-step" data-animate data-animate-delay="1">
+                <div class="process-number">01</div>
+                <h3>Source</h3>
+                <p>We partner directly with farms in Ethiopia, Colombia, and Guatemala — visiting in person every harvest season.</p>
+            </div>
+            <div class="process-step" data-animate data-animate-delay="2">
+                <div class="process-number">02</div>
+                <h3>Roast</h3>
+                <p>Small batches, roasted daily in our shop on a Probat drum roaster, calibrated for each origin's ideal profile.</p>
+            </div>
+            <div class="process-step" data-animate data-animate-delay="3">
+                <div class="process-number">03</div>
+                <h3>Dial In</h3>
+                <p>Every morning our baristas calibrate grind, dose, and extraction time until the shot is exactly right.</p>
+            </div>
+            <div class="process-step" data-animate data-animate-delay="4">
+                <div class="process-number">04</div>
+                <h3>Serve</h3>
+                <p>Your coffee is made to order, with care, by a person who genuinely loves what they're making.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MENU PREVIEW -->
+<section class="menu-preview">
+    <div class="container">
+        <div class="section-header text-center" data-animate>
+            <span class="section-label">Today's favorites</span>
+            <h2 class="section-title">From our kitchen</h2>
+            <p class="section-subtitle">From classic espresso to seasonal specialties — every item is made with intention</p>
+        </div>
+
+        <div class="menu-showcase">
+            <div class="menu-item-card" data-animate data-animate-delay="1">
+                <div class="menu-item-image">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&h=400&auto=format&fit=crop&q=85" alt="Signature Espresso" loading="lazy">
+                    <div class="menu-item-badge">Popular</div>
+                </div>
+                <div class="menu-item-content">
+                    <h3>Signature Espresso</h3>
+                    <p>Rich, smooth double shot — our house blend, pulled to order every time</p>
+                    <div class="menu-item-footer">
+                        <span class="price">$3.50</span>
+                        <button class="quick-add" aria-label="Add Signature Espresso"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item-card" data-animate data-animate-delay="2">
+                <div class="menu-item-image">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&h=400&auto=format&fit=crop&q=85" alt="Honey Lavender Latte" loading="lazy">
+                    <div class="menu-item-badge">Seasonal</div>
+                </div>
+                <div class="menu-item-content">
+                    <h3>Honey Lavender Latte</h3>
+                    <p>Espresso with housemade lavender syrup and local Willamette Valley honey</p>
+                    <div class="menu-item-footer">
+                        <span class="price">$5.50</span>
+                        <button class="quick-add" aria-label="Add Honey Lavender Latte"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item-card" data-animate data-animate-delay="3">
+                <div class="menu-item-image">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&h=400&auto=format&fit=crop&q=85" alt="Almond Croissant" loading="lazy">
+                    <div class="menu-item-badge">New</div>
+                </div>
+                <div class="menu-item-content">
+                    <h3>Almond Croissant</h3>
+                    <p>Buttery 72-hour laminated pastry filled with almond cream, baked golden every morning</p>
+                    <div class="menu-item-footer">
+                        <span class="price">$4.50</span>
+                        <button class="quick-add" aria-label="Add Almond Croissant"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-cta" data-animate>
+            <a href="menu.html" class="btn btn-outline">
+                <span>View Full Menu</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- PHOTO STRIP -->
+<div class="photo-strip">
+    <div class="photo-strip-item">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&h=300&auto=format&fit=crop&q=80" alt="Barista crafting espresso" loading="lazy">
+    </div>
+    <div class="photo-strip-item">
+        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=500&h=300&auto=format&fit=crop&q=80" alt="Fresh roasted coffee beans" loading="lazy">
+    </div>
+    <div class="photo-strip-item">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500&h=300&auto=format&fit=crop&q=80" alt="Golden croissants" loading="lazy">
+    </div>
+    <div class="photo-strip-item">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=500&h=300&auto=format&fit=crop&q=80" alt="Haven Cafe interior" loading="lazy">
+    </div>
+    <div class="photo-strip-item">
+        <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c820?w=500&h=300&auto=format&fit=crop&q=80" alt="Avocado toast" loading="lazy">
+    </div>
+</div>
+
+<!-- ABOUT PREVIEW -->
+<section class="about-preview">
+    <div class="about-content-wrapper">
+        <div class="about-image" data-animate>
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&h=900&auto=format&fit=crop&q=85" alt="Haven Cafe warm interior" loading="lazy">
+        </div>
+        <div class="about-content" data-animate data-animate-delay="2">
+            <span class="section-label">Our story</span>
+            <h2 class="section-title">Five years of craft & community</h2>
+            <p>What started as a dream to create Portland's perfect neighborhood cafe has grown into something genuinely beautiful. Every morning, we open our doors not just to serve coffee, but to build connections.</p>
+            <p>Our baristas are artists. Our bakers are alchemists. Our space is yours. Whether you're here for a quick espresso or settling in with your laptop, you're part of the Haven family.</p>
+            <a href="about.html" class="link-arrow">
+                <span>Read our full story</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- PRESS -->
+<section class="press-section">
+    <div class="container">
+        <span class="press-label">As seen in</span>
+        <div class="press-logos">
+            <span class="press-logo">Portland Monthly</span>
+            <span class="press-logo">Eater PDX</span>
+            <span class="press-logo">Willamette Week</span>
+            <span class="press-logo">Oregon Live</span>
+            <span class="press-logo">Condé Nast Traveler</span>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+    <div class="container">
+        <div class="section-header text-center" data-animate>
+            <span class="section-label">What people say</span>
+            <h2 class="section-title">Loved by the community</h2>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card" data-animate data-animate-delay="1">
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"The best latte I've ever had. The atmosphere is warm, the staff is genuine, and the pastries are to die for. This is my happy place in Portland."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&auto=format&fit=crop&crop=face&q=80" alt="Sarah Mitchell" loading="lazy">
+                    </div>
+                    <div class="testimonial-author-info">
+                        <strong>Sarah Mitchell</strong>
+                        <span>Regular customer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card" data-animate data-animate-delay="2">
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"I come here every morning before work. The consistency is incredible — every cup is perfect, and the team already knows my order. Feels like home."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&auto=format&fit=crop&crop=face&q=80" alt="James Chen" loading="lazy">
+                    </div>
+                    <div class="testimonial-author-info">
+                        <strong>James Chen</strong>
+                        <span>Morning regular</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card" data-animate data-animate-delay="3">
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Haven isn't just a cafe, it's a community. I've met so many people here. The coffee is exceptional, but the atmosphere is what keeps me coming back every week."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&auto=format&fit=crop&crop=face&q=80" alt="Maya Rodriguez" loading="lazy">
+                    </div>
+                    <div class="testimonial-author-info">
+                        <strong>Maya Rodriguez</strong>
+                        <span>Local artist</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+    <div class="container">
+        <div class="newsletter-inner" data-animate>
+            <h2>Stay in the loop</h2>
+            <p>New seasonal drinks, events, and early access to our limited roasts — delivered to your inbox.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required aria-label="Email address">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content" data-animate>
+            <h2>Ready to experience Haven?</h2>
+            <p>Visit us today and discover why Portland keeps coming back</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn btn-primary">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Find Us</span>
+                </a>
+                <a href="menu.html" class="btn btn-secondary">
+                    <i class="fas fa-utensils"></i>
+                    <span>View Menu</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <div class="footer-logo"><i class="fas fa-mug-hot"></i><span>Haven Cafe</span></div>
+                <p class="footer-tagline">Where every cup tells a story</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Visit Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Wholesale Coffee</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Hours</h4>
+                <ul class="footer-info">
+                    <li><strong style="color:rgba(255,255,255,0.8)">Mon – Fri</strong></li>
+                    <li>7:00 AM – 6:00 PM</li>
+                    <li style="margin-top:0.5rem"><strong style="color:rgba(255,255,255,0.8)">Sat – Sun</strong></li>
+                    <li>8:00 AM – 5:00 PM</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Visit</h4>
+                <ul class="footer-info">
+                    <li><i class="fas fa-map-marker-alt"></i> 456 Oak Street, Portland, OR 97214</li>
+                    <li><i class="fas fa-phone"></i> (503) 555-0123</li>
+                    <li><i class="fas fa-envelope"></i> hello@havencafe.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Haven Cafe. All rights reserved.</p>
+            <p>Made with <i class="fas fa-heart" style="color:var(--accent)"></i> in Portland, OR</p>
+        </div>
+    </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Close"><i class="fas fa-times"></i></button>
+    <img class="lightbox-img" src="" alt="">
+    <span class="lightbox-caption"></span>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

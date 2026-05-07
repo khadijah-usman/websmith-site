@@ -1,0 +1,12 @@
+# Environment variables — never commit these
+.env
+
+# Local JSON database files — production uses Supabase
+data/
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db

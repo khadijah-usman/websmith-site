@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu — Haven Cafe · Portland, OR</title>
+    <meta name="description" content="Explore Haven Cafe's full menu — single-origin espresso drinks, cold brew, handcrafted pastries, and seasonal specials.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div class="page-loader" id="pageLoader">
+    <div class="loader-logo"><i class="fas fa-mug-hot"></i><span>Haven</span></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+            <i class="fas fa-mug-hot"></i><span>Haven</span>
+        </a>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="menu.html" class="nav-link active">Menu</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="contact.html" class="nav-btn">
+                <i class="far fa-calendar"></i><span>Reserve a Table</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1920&h=800&auto=format&fit=crop&q=85');"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content container">
+        <span class="section-label">Our offerings</span>
+        <h1>The Menu</h1>
+        <p>Carefully crafted drinks and freshly baked goods — made with love, every single day</p>
+    </div>
+</section>
+
+<!-- STICKY CATEGORY NAV -->
+<nav class="menu-nav" aria-label="Menu categories">
+    <div class="menu-nav-inner">
+        <button class="menu-tab active" data-target="hot-coffee">
+            <i class="fas fa-mug-hot"></i> Hot Coffee
+        </button>
+        <button class="menu-tab" data-target="cold-drinks">
+            <i class="fas fa-glass-whiskey"></i> Cold Drinks
+        </button>
+        <button class="menu-tab" data-target="pastries">
+            <i class="fas fa-bread-slice"></i> Pastries & Food
+        </button>
+        <button class="menu-tab" data-target="seasonal">
+            <i class="fas fa-star"></i> Seasonal
+        </button>
+    </div>
+</nav>
+
+<!-- ======================== HOT COFFEE ======================== -->
+<section class="menu-section" id="hot-coffee">
+    <div class="container">
+        <div class="section-header" data-animate>
+            <span class="section-label">Espresso bar</span>
+            <h2 class="section-title">Hot Coffee</h2>
+            <p class="section-subtitle">All espresso drinks use our signature in-house single-origin roast, dialed in fresh each morning</p>
+        </div>
+        <div class="menu-grid">
+
+            <div class="menu-card" data-animate data-animate-delay="1">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600&h=400&auto=format&fit=crop&q=85" alt="Signature Espresso" loading="lazy">
+                    <span class="menu-card-badge">Popular</span>
+                </div>
+                <div class="menu-card-body">
+                    <h3>Signature Espresso</h3>
+                    <p>Rich, smooth double shot pulled fresh to order. Our house Ethiopian blend shines here.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$3.50</span>
+                        <button class="quick-add" aria-label="Add Signature Espresso"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="2">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&h=400&auto=format&fit=crop&q=85" alt="Cappuccino" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Cappuccino</h3>
+                    <p>Equal parts espresso, steamed milk, and thick velvety microfoam — the classic, done right.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$4.50</span>
+                        <button class="quick-add" aria-label="Add Cappuccino"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="3">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1561047029-3000c68339ca?w=600&h=400&auto=format&fit=crop&q=85" alt="Classic Latte" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Classic Latte</h3>
+                    <p>Silky steamed milk over a rich espresso base, finished with signature latte art.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$5.00</span>
+                        <button class="quick-add" aria-label="Add Classic Latte"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="4">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1521302080334-4bebac2763a6?w=600&h=400&auto=format&fit=crop&q=85" alt="Americano" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Americano</h3>
+                    <p>Bold espresso diluted with hot water — clean, full-bodied, incredibly satisfying.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$3.75</span>
+                        <button class="quick-add" aria-label="Add Americano"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="1">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=600&h=400&auto=format&fit=crop&q=85" alt="Mocha" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Mocha</h3>
+                    <p>Espresso with housemade dark chocolate sauce and steamed milk. Indulgent and balanced.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$5.25</span>
+                        <button class="quick-add" aria-label="Add Mocha"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="2">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&h=400&auto=format&fit=crop&q=85" alt="Flat White" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Flat White</h3>
+                    <p>Double ristretto with a thin layer of velvety micro-steamed milk. Coffee-forward perfection.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$4.75</span>
+                        <button class="quick-add" aria-label="Add Flat White"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ======================== COLD DRINKS ======================== -->
+<section class="menu-section" id="cold-drinks">
+    <div class="container">
+        <div class="section-header" data-animate>
+            <span class="section-label">Chilled & refreshing</span>
+            <h2 class="section-title">Cold Drinks</h2>
+            <p class="section-subtitle">Crafted for those who like their coffee cool, their mornings smooth, and their afternoons even smoother</p>
+        </div>
+        <div class="menu-grid">
+
+            <div class="menu-card" data-animate data-animate-delay="1">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&h=400&auto=format&fit=crop&q=85" alt="Cold Brew" loading="lazy">
+                    <span class="menu-card-badge">Popular</span>
+                </div>
+                <div class="menu-card-body">
+                    <h3>Cold Brew</h3>
+                    <p>Steeped 20 hours in cold water for a smooth, low-acid concentrate. Served over ice.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$5.00</span>
+                        <button class="quick-add" aria-label="Add Cold Brew"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="2">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=600&h=400&auto=format&fit=crop&q=85" alt="Iced Latte" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Iced Latte</h3>
+                    <p>Fresh espresso over ice with your choice of whole, oat, or almond milk.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$5.00</span>
+                        <button class="quick-add" aria-label="Add Iced Latte"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="3">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=600&h=400&auto=format&fit=crop&q=85" alt="Iced Matcha Latte" loading="lazy">
+                    <span class="menu-card-badge">New</span>
+                </div>
+                <div class="menu-card-body">
+                    <h3>Iced Matcha Latte</h3>
+                    <p>Ceremonial-grade matcha whisked smooth with cold oat milk over crushed ice.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$5.50</span>
+                        <button class="quick-add" aria-label="Add Iced Matcha Latte"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="4">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&h=400&auto=format&fit=crop&q=85" alt="Iced Americano" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Iced Americano</h3>
+                    <p>Espresso shots chilled over ice with a splash of cold water. Clean and refreshing.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$4.00</span>
+                        <button class="quick-add" aria-label="Add Iced Americano"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ======================== PASTRIES & FOOD ======================== -->
+<section class="menu-section" id="pastries">
+    <div class="container">
+        <div class="section-header" data-animate>
+            <span class="section-label">Baked fresh daily</span>
+            <h2 class="section-title">Pastries & Food</h2>
+            <p class="section-subtitle">Our bakers arrive at 4am — so everything you eat was made hours ago, not days ago</p>
+        </div>
+        <div class="menu-grid">
+
+            <div class="menu-card" data-animate data-animate-delay="1">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&h=400&auto=format&fit=crop&q=85" alt="Butter Croissant" loading="lazy">
+                    <span class="menu-card-badge">Popular</span>
+                </div>
+                <div class="menu-card-body">
+                    <h3>Butter Croissant</h3>
+                    <p>72-hour laminated dough with cultured European butter. Shatteringly flaky outside, pillowy inside.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$3.75</span>
+                        <button class="quick-add" aria-label="Add Butter Croissant"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="2">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?w=600&h=400&auto=format&fit=crop&q=85" alt="Almond Croissant" loading="lazy">
+                    <span class="menu-card-badge">New</span>
+                </div>
+                <div class="menu-card-body">
+                    <h3>Almond Croissant</h3>
+                    <p>Day-old croissant filled with housemade frangipane, topped with toasted almond slivers and powdered sugar.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$4.50</span>
+                        <button class="quick-add" aria-label="Add Almond Croissant"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="3">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&h=400&auto=format&fit=crop&q=85" alt="Blueberry Muffin" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Blueberry Muffin</h3>
+                    <p>Loaded with fresh Oregon blueberries, a crunchy turbinado sugar dome. Fragrant and light.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$3.50</span>
+                        <button class="quick-add" aria-label="Add Blueberry Muffin"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="4">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c820?w=600&h=400&auto=format&fit=crop&q=85" alt="Avocado Toast" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Avocado Toast</h3>
+                    <p>House sourdough, smashed avocado, chili flakes, lemon zest, and fresh microgreens.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$9.00</span>
+                        <button class="quick-add" aria-label="Add Avocado Toast"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="1">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&h=400&auto=format&fit=crop&q=85" alt="Granola Bowl" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Granola Bowl</h3>
+                    <p>House granola with Greek yogurt, seasonal fruit, local honey, and toasted seeds.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$8.50</span>
+                        <button class="quick-add" aria-label="Add Granola Bowl"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="2">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&h=400&auto=format&fit=crop&q=85" alt="Breakfast Sandwich" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Breakfast Sandwich</h3>
+                    <p>Soft scrambled egg, aged white cheddar, and house aioli on a toasted brioche bun.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$10.00</span>
+                        <button class="quick-add" aria-label="Add Breakfast Sandwich"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ======================== SEASONAL ======================== -->
+<section class="menu-section" id="seasonal">
+    <div class="container">
+        <div class="section-header" data-animate>
+            <span class="section-label">Limited time only</span>
+            <h2 class="section-title">Seasonal Specials</h2>
+            <p class="section-subtitle">Rotating creations inspired by what's fresh, local, and worth celebrating right now</p>
+        </div>
+        <div class="menu-grid">
+
+            <div class="menu-card" data-animate data-animate-delay="1">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&h=400&auto=format&fit=crop&q=85" alt="Honey Lavender Latte" loading="lazy">
+                    <span class="menu-card-badge">Fan Fave</span>
+                </div>
+                <div class="menu-card-body">
+                    <h3>Honey Lavender Latte</h3>
+                    <p>Espresso with housemade lavender syrup and raw Willamette Valley honey. Floral, sweet, and grounding.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$5.50</span>
+                        <button class="quick-add" aria-label="Add Honey Lavender Latte"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="2">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600&h=400&auto=format&fit=crop&q=85" alt="Rose Cardamom Latte" loading="lazy">
+                    <span class="menu-card-badge">New</span>
+                </div>
+                <div class="menu-card-body">
+                    <h3>Rose Cardamom Latte</h3>
+                    <p>Fragrant rose water and freshly ground cardamom in steamed oat milk. Elegant and aromatic.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$5.75</span>
+                        <button class="quick-add" aria-label="Add Rose Cardamom Latte"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-animate data-animate-delay="3">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600&h=400&auto=format&fit=crop&q=85" alt="Brown Butter Toffee Latte" loading="lazy">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Brown Butter Toffee</h3>
+                    <p>Espresso with housemade brown butter toffee syrup, steamed milk, and a Maldon sea salt finish.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$5.75</span>
+                        <button class="quick-add" aria-label="Add Brown Butter Toffee"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content" data-animate>
+            <h2>Ready to visit us in person?</h2>
+            <p>Come in and let our baristas craft something perfect for you</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn btn-primary">
+                    <i class="fas fa-map-marker-alt"></i><span>Get Directions</span>
+                </a>
+                <a href="about.html" class="btn btn-secondary">
+                    <i class="fas fa-book-open"></i><span>Our Story</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <div class="footer-logo"><i class="fas fa-mug-hot"></i><span>Haven Cafe</span></div>
+                <p class="footer-tagline">Where every cup tells a story</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Visit Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Hours</h4>
+                <ul class="footer-info">
+                    <li><strong style="color:rgba(255,255,255,0.8)">Mon – Fri</strong></li>
+                    <li>7:00 AM – 6:00 PM</li>
+                    <li style="margin-top:0.5rem"><strong style="color:rgba(255,255,255,0.8)">Sat – Sun</strong></li>
+                    <li>8:00 AM – 5:00 PM</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Visit</h4>
+                <ul class="footer-info">
+                    <li><i class="fas fa-map-marker-alt"></i> 456 Oak Street, Portland, OR 97214</li>
+                    <li><i class="fas fa-phone"></i> (503) 555-0123</li>
+                    <li><i class="fas fa-envelope"></i> hello@havencafe.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Haven Cafe. All rights reserved.</p>
+            <p>Made with <i class="fas fa-heart" style="color:var(--accent)"></i> in Portland, OR</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

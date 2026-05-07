@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Process — Websmith</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <span class="brand-icon">⚒</span>
+                <span class="brand-text">Websmith</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="process.html" class="nav-link active">Process</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="questionnaire.html" class="nav-link">Kickoff</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-cta" onclick="location.href='contact.html'">Start project</button>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-label">How it works</span>
+            <h1 class="page-title">How it works</h1>
+            <p class="page-subtitle">From first call to final launch — here's exactly what to expect at every stage.</p>
+        </div>
+    </section>
+
+    <section class="process-section">
+        <div class="container">
+            <div class="process-steps-full">
+
+                <div class="process-step-full reveal">
+                    <div class="step-num">01</div>
+                    <div class="step-content">
+                        <div class="step-icon"><i class="fas fa-phone"></i></div>
+                        <h3>Discovery call</h3>
+                        <p>We kick things off with a free 30-minute call. I'll ask about your brand, goals, audience, and timeline. You'll leave with a clear sense of what we'll build together and what it'll cost.</p>
+                        <ul class="step-details">
+                            <li><i class="fas fa-check"></i> Free 30-min consultation</li>
+                            <li><i class="fas fa-check"></i> Scope & timeline definition</li>
+                            <li><i class="fas fa-check"></i> Custom quote within 24hrs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="process-step-full reveal">
+                    <div class="step-num">02</div>
+                    <div class="step-content">
+                        <div class="step-icon"><i class="fas fa-clipboard-list"></i></div>
+                        <h3>Branding questionnaire</h3>
+                        <p>Before a single pixel is designed, you'll fill out my branding questionnaire. Your answers shape everything — color palette, typography, tone, and visual direction. The result: a custom mood board that becomes the blueprint for your site.</p>
+                        <ul class="step-details">
+                            <li><i class="fas fa-check"></i> 5-question brand deep-dive</li>
+                            <li><i class="fas fa-check"></i> Custom mood board generated</li>
+                            <li><i class="fas fa-check"></i> Color palette & font pairing</li>
+                        </ul>
+                        <a href="questionnaire.html" class="btn btn-secondary" style="margin-top:1.5rem; width:fit-content;">
+                            <span>Try the quiz now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="process-step-full reveal">
+                    <div class="step-num">03</div>
+                    <div class="step-content">
+                        <div class="step-icon"><i class="fas fa-pencil-ruler"></i></div>
+                        <h3>Design & mockup</h3>
+                        <p>Using your mood board as a guide, I design the full site in Figma before writing a single line of code. You review, give feedback, and we refine until every detail is exactly right.</p>
+                        <ul class="step-details">
+                            <li><i class="fas fa-check"></i> Full Figma mockup</li>
+                            <li><i class="fas fa-check"></i> 2 revision rounds included</li>
+                            <li><i class="fas fa-check"></i> Desktop & mobile previews</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="process-step-full reveal">
+                    <div class="step-num">04</div>
+                    <div class="step-content">
+                        <div class="step-icon"><i class="fas fa-code"></i></div>
+                        <h3>Development</h3>
+                        <p>I build your site with clean, hand-coded HTML, CSS, and JavaScript. No bloated frameworks, no page builders. You get live preview links throughout so you can watch the site come to life.</p>
+                        <ul class="step-details">
+                            <li><i class="fas fa-check"></i> 100% hand-coded</li>
+                            <li><i class="fas fa-check"></i> Live preview links</li>
+                            <li><i class="fas fa-check"></i> Performance-first build</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="process-step-full reveal">
+                    <div class="step-num">05</div>
+                    <div class="step-content">
+                        <div class="step-icon"><i class="fas fa-rocket"></i></div>
+                        <h3>Launch & support</h3>
+                        <p>Final review, domain connection, hosting setup, and go live. After launch I'm still here — optional maintenance plans keep your site fast and up to date.</p>
+                        <ul class="step-details">
+                            <li><i class="fas fa-check"></i> Domain & hosting setup</li>
+                            <li><i class="fas fa-check"></i> 30-day post-launch support</li>
+                            <li><i class="fas fa-check"></i> Optional maintenance plan</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="services-cta reveal">
+                <p>Ready to get started?</p>
+                <a href="contact.html" class="btn btn-primary">
+                    <span>Book a discovery call</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand"><span class="brand-icon">⚒</span><span class="brand-text">Websmith</span></div>
+                    <p>Building websites that stand out.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="work.html">Work</a>
+                    <a href="services.html">Services</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="questionnaire.html">Brand Quiz</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Websmith. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
