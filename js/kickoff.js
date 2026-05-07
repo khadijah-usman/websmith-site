@@ -764,17 +764,20 @@ async function submitToBackend() {
         ? `$${est.minPrice.toLocaleString()} – $${est.maxPrice.toLocaleString()}`
         : `$${est.minPrice.toLocaleString()}+`;
 
-    try {
-        await fetch('/api/kickoff', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-                ...state.answers,
-                type: state.type,
-                estimate: { tier: est.tier, price }
-            })
-        });
-    } catch { /* fail silently — still show success */ }
+    const res = await fetch('/api/kickoff', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            ...state.answers,
+            type: state.type,
+            estimate: { tier: est.tier, price }
+        })
+    });
+
+    if (!res.ok) {
+        const text = await res.text();
+        console.error('Kickoff submit error:', res.status, text);
+    }
 }
 
 // ── Success screen ────────────────────────────────────────────────
